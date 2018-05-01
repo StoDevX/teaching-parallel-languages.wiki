@@ -24,6 +24,10 @@ This code example shows that without calling `join`, the program will exit witho
 
 ### Part 3 - Computing Area Under Trapezoids
 
+[Here](https://play.rust-lang.org/?gist=7e246ec07d0debab5122060acc88717a&version=stable&mode=debug) is the trapezoid problem implemented in Rust, following the steps from the [C++ tutorial](https://www.cs.stolaf.edu/wiki/index.php/Trapezoid_Tutorial) except it's running in the browser! 
+
 ### More Ideas
 
-We can count the frequency of the 150 million digits of Pi as shown [here](https://ipyparallel.readthedocs.io/en/latest/demos.html).
+* We can count the frequency of the 150 million digits of Pi as shown [here](https://ipyparallel.readthedocs.io/en/latest/demos.html).
+* Follow the [dining philosophers guide](https://doc.rust-lang.org/1.2.0/book/dining-philosophers.html) from the Rust book. It walks you through a deadlock and how to fix it. 
+* Creating the [Game of Life](https://stogit.cs.stolaf.edu/pdc-f16/rust) as well is a really fun and visual project. 
